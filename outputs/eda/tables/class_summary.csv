@@ -1,0 +1,13 @@
+Attack_type,count
+DOS_SYN_Hping,90089
+Thing_Speak,7654
+ARP_poisioning,7625
+MQTT_Publish,4142
+NMAP_UDP_SCAN,2584
+NMAP_XMAS_TREE_SCAN,2010
+NMAP_OS_DETECTION,2000
+NMAP_TCP_scan,1002
+DDOS_Slowloris,533
+Wipro_bulb,219
+Metasploit_Brute_Force_SSH,36
+NMAP_FIN_SCAN,28

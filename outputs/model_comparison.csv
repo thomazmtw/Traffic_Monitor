@@ -1,0 +1,5 @@
+Model,Accuracy,Macro_F1
+HistGradientBoosting,0.9945,0.9741
+ExtraTrees,0.9953,0.9713
+RandomForest,0.995,0.9667
+LogisticRegression,0.8322,0.6214
