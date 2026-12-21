@@ -1,0 +1,13 @@
+Attack_type,traffic_group,flow_count,percentage
+DOS_SYN_Hping,Attack,90089,76.4
+Thing_Speak,Normal,7654,6.49
+ARP_poisioning,Attack,7625,6.47
+MQTT_Publish,Normal,4142,3.51
+NMAP_UDP_SCAN,Attack,2584,2.19
+NMAP_XMAS_TREE_SCAN,Attack,2010,1.7
+NMAP_OS_DETECTION,Attack,2000,1.7
+NMAP_TCP_scan,Attack,1002,0.85
+DDOS_Slowloris,Attack,533,0.45
+Wipro_bulb,Normal,219,0.19
+Metasploit_Brute_Force_SSH,Attack,36,0.03
+NMAP_FIN_SCAN,Attack,28,0.02

@@ -1,5 +1,11 @@
-Model,Accuracy,Macro_F1
-HistGradientBoosting,0.9945,0.9741
-ExtraTrees,0.9953,0.9713
-RandomForest,0.995,0.9667
-LogisticRegression,0.8322,0.6214
+Model,Family,Accuracy,Macro_F1,Weighted_F1,Binary_Accuracy,Train_Time_s,Predict_Time_s
+HistGradientBoosting,Histogram Boosting,0.9945,0.9741,0.9946,0.9963,3.5,0.196
+ExtraTrees,Tree Ensemble (Randomized),0.9953,0.9713,0.9953,0.9965,0.78,0.093
+KNN (k=5),Distance-Based,0.9931,0.9677,0.9931,0.9947,0.11,3.013
+RandomForest,Tree Ensemble (Bagging),0.995,0.9667,0.995,0.9965,1.04,0.092
+DecisionTree,Single Decision Tree,0.9942,0.9598,0.9942,0.9954,0.08,0.004
+MLP NeuralNet,Neural Network (MLP),0.9881,0.8673,0.988,0.9927,17.17,0.025
+GaussianNB,Probabilistic (Naive Bayes),0.9114,0.6674,0.9208,0.9302,0.03,0.018
+LinearSVC,Support Vector Machine,0.9159,0.6289,0.9264,0.957,2.44,0.005
+LogisticRegression,Linear Classifier,0.8322,0.6214,0.8682,0.9259,11.21,0.004
+AdaBoost,Adaptive Boosting,0.934,0.4657,0.9262,0.9752,2.54,0.33
