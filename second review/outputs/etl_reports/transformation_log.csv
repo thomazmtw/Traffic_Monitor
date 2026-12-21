@@ -1,0 +1,7 @@
+step,reason,rows_before,rows_after,rows_removed
+T1 Drop unwanted columns,"Removed index & constant columns: Unnamed: 0, bwd_URG_flag_count",123117,123117,0
+T2 Standardize text,Trimmed text columns and mapped Zeek '-' service to 'unknown',123117,123117,0
+T3 Clean missing & inf,Replaced any +/-inf with NaN and dropped incomplete records,123117,123117,0
+T4 Remove duplicates,Removed exact duplicate network flows before train/test splitting,123117,117922,5195
+T5 Enrich labels,Added traffic_group (Normal/Attack) and binary is_attack indicator,117922,117922,0
+T6 Feature selection & split,"Selected 6 ML features and stratified 80/20 split (94,337 train / 23,585 test)",117922,117922,0

@@ -1,0 +1,16 @@
+id.resp_p,total_flows,attack_flows,normal_flows,dominant_class
+21,90095,90095,0,DOS_SYN_Hping
+53,7028,3194,3834,Thing_Speak
+1883,4138,0,4138,MQTT_Publish
+80,3344,847,2497,Thing_Speak
+443,3127,1910,1217,ARP_poisioning
+5353,2045,2013,32,ARP_poisioning
+137,383,381,2,ARP_poisioning
+123,115,11,104,Thing_Speak
+17417,75,75,0,NMAP_UDP_SCAN
+829,73,73,0,NMAP_UDP_SCAN
+22,62,62,0,Metasploit_Brute_Force_SSH
+6668,44,5,39,Wipro_bulb
+67,30,16,14,ARP_poisioning
+631,25,25,0,NMAP_UDP_SCAN
+50002,22,5,17,Thing_Speak
